@@ -88,5 +88,9 @@
                 "  * Get involved with the Drupal community: https://drupal.org/getting-involved"
             ]
         }
+    },
+    "scripts": {
+      "post-install-cmd": ["rm -f core/install.php"],
+      "post-update-cmd": ["rm -f core/install.php"]
     }
 }
