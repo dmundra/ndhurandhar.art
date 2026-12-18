@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "9bb22b3e4c4fa595ebc8e70da2275734",
+    "content-hash": "a8988f0048706f80713e9a328149e515",
     "packages": [
         {
             "name": "altcha-org/altcha",
@@ -3209,27 +3209,27 @@
         },
         {
             "name": "drupal/better_exposed_filters",
-            "version": "7.2.0",
+            "version": "8.0.1",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/better_exposed_filters.git",
-                "reference": "7.2.0"
+                "reference": "8.0.1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/better_exposed_filters-7.2.0.zip",
-                "reference": "7.2.0",
-                "shasum": "dcb7b5e560fe578ef041cf7e1f6a691dc4d56575"
+                "url": "https://ftp.drupal.org/files/projects/better_exposed_filters-8.0.1.zip",
+                "reference": "8.0.1",
+                "shasum": "35a3b5e119e53f69fa22b24dcfc6a5c6fb9f66bf"
             },
             "require": {
-                "drupal/core": "^10.3 || ^11 || ^12",
+                "drupal/core": "^11.4 || ^12",
                 "drupal/nouislider_js": "^15.8.1"
             },
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "7.2.0",
-                    "datestamp": "1791536367",
+                    "version": "8.0.1",
+                    "datestamp": "1797031035",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -3288,7 +3288,7 @@
                 "source": "https://git.drupalcode.org/project/better_exposed_filters",
                 "issues": "https://www.drupal.org/project/issues/better_exposed_filters"
             },
-            "published-time": "2026-10-09T08:59:07+00:00"
+            "published-time": "2026-12-11T23:16:55+00:00"
         },
         {
             "name": "drupal/bpmn_io",
@@ -4688,39 +4688,6 @@
             "published-time": "2025-06-20T14:25:34+00:00"
         },
         {
-            "name": "drupal/drupal_cms_blog",
-            "version": "1.0.6",
-            "source": {
-                "type": "git",
-                "url": "https://git.drupalcode.org/project/drupal_cms_blog.git",
-                "reference": "cac9387c185ac10620672066dfa4fcea868b5313"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://git.drupalcode.org/api/v4/projects/project%2Fdrupal_cms_blog/repository/archive.zip?sha=cac9387c185ac10620672066dfa4fcea868b5313",
-                "reference": "cac9387c185ac10620672066dfa4fcea868b5313",
-                "shasum": ""
-            },
-            "require": {
-                "drupal/add_content_by_bundle": "^1.2.2",
-                "drupal/better_exposed_filters": "^7",
-                "drupal/core": ">=10.4",
-                "drupal/drupal_cms_page": "~1.0.3",
-                "drupal/selective_better_exposed_filters": "^3"
-            },
-            "type": "drupal-recipe",
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "GPL-2.0-or-later"
-            ],
-            "description": "Adds a blog post content type and listing page.",
-            "support": {
-                "source": "https://git.drupalcode.org/project/drupal_cms_blog/-/tree/1.0.6"
-            },
-            "time": "2025-06-10T11:21:21+00:00",
-            "published-time": "2025-06-16T19:40:15+00:00"
-        },
-        {
             "name": "drupal/drupal_cms_case_study",
             "version": "1.0.6",
             "source": {
@@ -4925,39 +4892,6 @@
             },
             "time": "2025-06-10T11:21:21+00:00",
             "published-time": "2025-06-20T14:27:47+00:00"
-        },
-        {
-            "name": "drupal/drupal_cms_news",
-            "version": "1.0.6",
-            "source": {
-                "type": "git",
-                "url": "https://git.drupalcode.org/project/drupal_cms_news.git",
-                "reference": "fc3bd10ef424a3a9c636f45fc0974634dfb688b7"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://git.drupalcode.org/api/v4/projects/project%2Fdrupal_cms_news/repository/archive.zip?sha=fc3bd10ef424a3a9c636f45fc0974634dfb688b7",
-                "reference": "fc3bd10ef424a3a9c636f45fc0974634dfb688b7",
-                "shasum": ""
-            },
-            "require": {
-                "drupal/add_content_by_bundle": "^1.2.2",
-                "drupal/better_exposed_filters": "^7",
-                "drupal/core": ">=10.4",
-                "drupal/drupal_cms_page": "~1.0.3",
-                "drupal/selective_better_exposed_filters": "^3"
-            },
-            "type": "drupal-recipe",
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "GPL-2.0-or-later"
-            ],
-            "description": "Adds a news content type and listing page.",
-            "support": {
-                "source": "https://git.drupalcode.org/project/drupal_cms_news/-/tree/1.0.6"
-            },
-            "time": "2025-06-10T11:21:21+00:00",
-            "published-time": "2025-06-16T19:40:49+00:00"
         },
         {
             "name": "drupal/drupal_cms_olivero",
@@ -8535,27 +8469,32 @@
         },
         {
             "name": "drupal/selective_better_exposed_filters",
-            "version": "3.0.3",
+            "version": "4.0.0",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/selective_better_exposed_filters.git",
-                "reference": "3.0.3"
+                "reference": "4.0.0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/selective_better_exposed_filters-3.0.3.zip",
-                "reference": "3.0.3",
-                "shasum": "31890e23361bf22641b2355c78c5e21c02e2e1bc"
+                "url": "https://ftp.drupal.org/files/projects/selective_better_exposed_filters-4.0.0.zip",
+                "reference": "4.0.0",
+                "shasum": "2bc46f8cae5d72c11fd0a34d1a1390246a326dc9"
             },
             "require": {
-                "drupal/better_exposed_filters": "^4.0 || ^5.0 || ^6.0 || ^7.0",
-                "drupal/core": "^8 || ^9 || ^10 || ^11"
+                "drupal/better_exposed_filters": "^7.1 || ^8.0",
+                "drupal/core": "^11 || ^12"
+            },
+            "require-dev": {
+                "drupal/search_api": "^1.44",
+                "drupal/search_api_solr": "^4.3 || 4.4.x-dev",
+                "drupal/verf": "^2.2"
             },
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "3.0.3",
-                    "datestamp": "1719744192",
+                    "version": "4.0.0",
+                    "datestamp": "1797179271",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -8581,7 +8520,7 @@
                 "source": "http://cgit.drupalcode.org/selective_better_exposed_filters",
                 "issues": "https://www.drupal.org/project/issues/selective_better_exposed_filters"
             },
-            "published-time": "2024-06-30T10:43:06+00:00"
+            "published-time": "2026-12-13T16:27:31+00:00"
         },
         {
             "name": "drupal/seo_checklist",
